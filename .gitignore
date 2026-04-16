@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+allure-results/
+Reports/
+test-results/
+playwright-report/
+
+.vscode/
